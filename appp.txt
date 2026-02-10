@@ -1,2 +1,4 @@
 Main version 
 Welcome to Home Page
+
+Bug fixed applied
